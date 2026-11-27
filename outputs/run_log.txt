@@ -1,0 +1,144 @@
+{
+ "N": 7136,
+ "n": 446,
+ "k": 16,
+ "truth": {
+  "mean": 58.9582,
+  "total": 420726.0,
+  "P": 0.3404,
+  "S2": 2898.1308,
+  "S": 53.8343,
+  "sigma2": 2897.7247,
+  "skew": 4.0083,
+  "kurtosis": 35.818,
+  "median": 44.105,
+  "min": 0.04,
+  "max": 917.77,
+  "exceed_days": 2429
+ },
+ "comparison": [
+  {
+   "design": "SRSWOR",
+   "mean": 59.0666,
+   "se_mean": 2.2851,
+   "true_se": 2.4682,
+   "RE_vs_SRSWOR": 1.0,
+   "p": 0.343,
+   "RE_p_vs_SRSWOR": 1.0
+  },
+  {
+   "design": "SRSWR",
+   "mean": 56.1234,
+   "se_mean": 2.5646,
+   "true_se": 2.5489,
+   "RE_vs_SRSWOR": 0.938,
+   "p": 0.3027,
+   "RE_p_vs_SRSWOR": 0.938
+  },
+  {
+   "design": "Stratified (prop.)",
+   "mean": 61.5451,
+   "se_mean": 2.0941,
+   "true_se": 2.2286,
+   "RE_vs_SRSWOR": 1.227,
+   "p": 0.3564,
+   "RE_p_vs_SRSWOR": 1.265
+  },
+  {
+   "design": "Stratified (Neyman)",
+   "mean": 61.8936,
+   "se_mean": 2.1139,
+   "true_se": 2.1245,
+   "RE_vs_SRSWOR": 1.35,
+   "p": 0.3406,
+   "RE_p_vs_SRSWOR": 1.313
+  },
+  {
+   "design": "Systematic",
+   "mean": 58.7105,
+   "se_mean": 1.399,
+   "true_se": 1.1432,
+   "RE_vs_SRSWOR": 4.661,
+   "p": 0.3296,
+   "RE_p_vs_SRSWOR": 2.04
+  },
+  {
+   "design": "Cluster",
+   "mean": 52.3949,
+   "se_mean": 6.9854,
+   "true_se": 10.6913,
+   "RE_vs_SRSWOR": 0.054,
+   "p": 0.3372,
+   "RE_p_vs_SRSWOR": 0.057
+  }
+ ],
+ "icc": 0.6006,
+ "sim": [
+  {
+   "design": "SRSWOR",
+   "mean_of_estimates": 59.0389,
+   "bias": 0.0807,
+   "empirical_SE": 2.4976,
+   "MSE": 6.2318,
+   "coverage_95": 0.952,
+   "p_mean": 0.3397,
+   "p_empirical_SE": 0.0217,
+   "p_coverage_95": 0.946
+  },
+  {
+   "design": "SRSWR",
+   "mean_of_estimates": 59.1439,
+   "bias": 0.1857,
+   "empirical_SE": 2.4262,
+   "MSE": 5.9092,
+   "coverage_95": 0.954,
+   "p_mean": 0.3412,
+   "p_empirical_SE": 0.0221,
+   "p_coverage_95": 0.946
+  },
+  {
+   "design": "Stratified (prop.)",
+   "mean_of_estimates": 59.1011,
+   "bias": 0.1429,
+   "empirical_SE": 2.2613,
+   "MSE": 5.1238,
+   "coverage_95": 0.94,
+   "p_mean": 0.3414,
+   "p_empirical_SE": 0.0175,
+   "p_coverage_95": 0.97
+  },
+  {
+   "design": "Stratified (Neyman)",
+   "mean_of_estimates": 59.0038,
+   "bias": 0.0456,
+   "empirical_SE": 2.0491,
+   "MSE": 4.1924,
+   "coverage_95": 0.962,
+   "p_mean": 0.3399,
+   "p_empirical_SE": 0.018,
+   "p_coverage_95": 0.956
+  },
+  {
+   "design": "Systematic",
+   "mean_of_estimates": 58.9891,
+   "bias": 0.0309,
+   "empirical_SE": 1.1495,
+   "MSE": 1.3195,
+   "coverage_95": 1.0,
+   "p_mean": 0.3402,
+   "p_empirical_SE": 0.0155,
+   "p_coverage_95": 1.0
+  },
+  {
+   "design": "Cluster",
+   "mean_of_estimates": 59.2567,
+   "bias": 0.2984,
+   "empirical_SE": 10.6273,
+   "MSE": 112.8037,
+   "coverage_95": 0.896,
+   "p_mean": 0.3428,
+   "p_empirical_SE": 0.0896,
+   "p_coverage_95": 0.936
+  }
+ ]
+}

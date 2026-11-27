@@ -1,0 +1,903 @@
+{
+  "frame": {
+    "raw_rows": 29531,
+    "raw_cities": 26,
+    "rows_2019": 7446,
+    "missing_pm25_2019": 310,
+    "cities_2019_with_data": 23,
+    "cities_no_2019_data": [
+      "Aizawl",
+      "Ernakulam",
+      "Kochi"
+    ],
+    "N": 7136,
+    "zero_or_below_1": 1,
+    "above_500": [
+      {
+        "City": "Delhi",
+        "Date": "2019-11-03",
+        "y": 582.28
+      },
+      {
+        "City": "Guwahati",
+        "Date": "2019-05-04",
+        "y": 916.67
+      },
+      {
+        "City": "Shillong",
+        "Date": "2019-09-02",
+        "y": 914.64
+      },
+      {
+        "City": "Shillong",
+        "Date": "2019-09-03",
+        "y": 917.77
+      }
+    ],
+    "days_per_city": {
+      "Ahmedabad": 359,
+      "Amaravati": 318,
+      "Amritsar": 364,
+      "Bengaluru": 365,
+      "Bhopal": 106,
+      "Brajrajnagar": 345,
+      "Chandigarh": 106,
+      "Chennai": 365,
+      "Coimbatore": 200,
+      "Delhi": 365,
+      "Gurugram": 365,
+      "Guwahati": 319,
+      "Hyderabad": 365,
+      "Jaipur": 365,
+      "Jorapokhar": 234,
+      "Kolkata": 365,
+      "Lucknow": 365,
+      "Mumbai": 365,
+      "Patna": 364,
+      "Shillong": 93,
+      "Talcher": 339,
+      "Thiruvananthapuram": 351,
+      "Visakhapatnam": 353
+    }
+  },
+  "truth": {
+    "mean": 58.9582,
+    "total": 420726.0,
+    "P": 0.3404,
+    "S2": 2898.1308,
+    "S": 53.8343,
+    "sigma2": 2897.7247,
+    "skew": 4.0083,
+    "kurtosis": 35.818,
+    "median": 44.105,
+    "min": 0.04,
+    "max": 917.77,
+    "exceed_days": 2429
+  },
+  "sample_size": {
+    "S_prior": 56.5433,
+    "mean_prior": 69.2307,
+    "P_prior": 0.4335,
+    "N_prior": 5525,
+    "d_target": 5.0,
+    "n0": 491.3,
+    "n_required": 460,
+    "divisors_near": [
+      446,
+      892
+    ],
+    "n": 446,
+    "k": 16,
+    "f": 0.0625,
+    "fpc": 0.9375,
+    "achieved_margin": 5.081,
+    "n_prop_required": 359,
+    "achieved_margin_prop": 0.0445,
+    "table": [
+      {
+        "margin_d": 3,
+        "rel_margin_pct": 4.3,
+        "n0_SRSWR": 1365,
+        "n_SRSWOR": 1146
+      },
+      {
+        "margin_d": 4,
+        "rel_margin_pct": 5.8,
+        "n0_SRSWR": 768,
+        "n_SRSWOR": 694
+      },
+      {
+        "margin_d": 5,
+        "rel_margin_pct": 7.2,
+        "n0_SRSWR": 492,
+        "n_SRSWOR": 460
+      },
+      {
+        "margin_d": 6,
+        "rel_margin_pct": 8.7,
+        "n0_SRSWR": 342,
+        "n_SRSWOR": 326
+      },
+      {
+        "margin_d": 8,
+        "rel_margin_pct": 11.6,
+        "n0_SRSWR": 192,
+        "n_SRSWOR": 187
+      },
+      {
+        "margin_d": 10,
+        "rel_margin_pct": 14.4,
+        "n0_SRSWR": 123,
+        "n_SRSWOR": 121
+      }
+    ]
+  },
+  "unit1": {
+    "true": {
+      "V_wor": 6.091923,
+      "V_wr": 6.497141,
+      "SE_wor": 2.4682,
+      "SE_wr": 2.5489,
+      "RE_wor_over_wr": 1.0665,
+      "Vp_wor": 0.00047202,
+      "Vp_wr": 0.00050342,
+      "RE_p": 1.0665
+    },
+    "srswor": {
+      "mean": 59.0666,
+      "var_mean": 5.221553,
+      "se_mean": 2.2851,
+      "ci_mean": [
+        54.5879,
+        63.5453
+      ],
+      "total": 421499.2,
+      "var_total": 265894493.0,
+      "se_total": 16306.3,
+      "ci_total": [
+        389539.5,
+        453458.9
+      ],
+      "p": 0.343,
+      "var_p": 0.00047479,
+      "se_p": 0.0218,
+      "ci_p": [
+        0.3003,
+        0.3858
+      ],
+      "fpc": 0.9375,
+      "abs_err_mean": 0.1084,
+      "abs_err_p": 0.0027,
+      "covers_mean": true,
+      "covers_p": true,
+      "s2": 2484.0666
+    },
+    "srswr": {
+      "mean": 56.1234,
+      "var_mean": 6.57726,
+      "se_mean": 2.5646,
+      "ci_mean": [
+        51.0969,
+        61.15
+      ],
+      "total": 400496.6,
+      "var_total": 334930478.2,
+      "se_total": 18301.1,
+      "ci_total": [
+        364627.1,
+        436366.1
+      ],
+      "p": 0.3027,
+      "var_p": 0.00047431,
+      "se_p": 0.0218,
+      "ci_p": [
+        0.26,
+        0.3454
+      ],
+      "fpc": 1.0,
+      "abs_err_mean": 2.8348,
+      "abs_err_p": 0.0377,
+      "covers_mean": true,
+      "covers_p": true,
+      "s2": 2933.4578,
+      "distinct_units": 432
+    }
+  },
+  "unit2": {
+    "strata": [
+      {
+        "stratum": "Winter (Jan-Feb)",
+        "N_h": 1064,
+        "Ybar_h": 95.0375,
+        "S_h": 65.7511,
+        "P_h": 0.6438,
+        "W_h": 0.1491,
+        "S_h_prior": 63.8086,
+        "n_prop": 67,
+        "n_neyman": 87,
+        "n_neyman_true": 94
+      },
+      {
+        "stratum": "Pre-monsoon (Mar-May)",
+        "N_h": 1680,
+        "Ybar_h": 54.7693,
+        "S_h": 36.4624,
+        "P_h": 0.3315,
+        "W_h": 0.2354,
+        "S_h_prior": 39.6616,
+        "n_prop": 105,
+        "n_neyman": 85,
+        "n_neyman_true": 82
+      },
+      {
+        "stratum": "Monsoon (Jun-Sep)",
+        "N_h": 2336,
+        "Ybar_h": 30.899,
+        "S_h": 32.0206,
+        "P_h": 0.0616,
+        "W_h": 0.3274,
+        "S_h_prior": 32.8809,
+        "n_prop": 146,
+        "n_neyman": 98,
+        "n_neyman_true": 101
+      },
+      {
+        "stratum": "Post-monsoon (Oct-Dec)",
+        "N_h": 2056,
+        "Ybar_h": 75.5904,
+        "S_h": 60.9488,
+        "P_h": 0.5073,
+        "W_h": 0.2881,
+        "S_h_prior": 67.0858,
+        "n_prop": 128,
+        "n_neyman": 176,
+        "n_neyman_true": 169
+      }
+    ],
+    "true": {
+      "V_srs": 6.091923,
+      "V_prop": 4.966763,
+      "V_neyman": 4.513689,
+      "V_neyman_true": 4.502408,
+      "gain_prop_pct": 22.65,
+      "gain_neyman_pct": 34.97,
+      "gain_neyman_over_prop_pct": 10.04,
+      "Vp_prop": 0.00037301,
+      "Vp_neyman": 0.00035962,
+      "gain_p_prop_pct": 26.54,
+      "gain_p_neyman_pct": 31.26
+    },
+    "prop": {
+      "mean": 61.5451,
+      "var_mean": 4.385057,
+      "se_mean": 2.0941,
+      "ci_mean": [
+        57.4408,
+        65.6494
+      ],
+      "total": 439185.8,
+      "var_total": 223298063.9,
+      "se_total": 14943.2,
+      "ci_total": [
+        409897.7,
+        468473.8
+      ],
+      "p": 0.3564,
+      "var_p": 0.0003771,
+      "se_p": 0.0194,
+      "ci_p": [
+        0.3183,
+        0.3944
+      ],
+      "fpc": 0.9375,
+      "abs_err_mean": 2.5868,
+      "abs_err_p": 0.016,
+      "covers_mean": true,
+      "covers_p": true
+    },
+    "neyman": {
+      "mean": 61.8936,
+      "var_mean": 4.468614,
+      "se_mean": 2.1139,
+      "ci_mean": [
+        57.7504,
+        66.0368
+      ],
+      "total": 441672.8,
+      "var_total": 227552967.7,
+      "se_total": 15084.9,
+      "ci_total": [
+        412107.0,
+        471238.5
+      ],
+      "p": 0.3406,
+      "var_p": 0.00034237,
+      "se_p": 0.0185,
+      "ci_p": [
+        0.3043,
+        0.3769
+      ],
+      "fpc": 0.9375,
+      "abs_err_mean": 2.9354,
+      "abs_err_p": 0.0002,
+      "covers_mean": true,
+      "covers_p": true
+    }
+  },
+  "unit3": {
+    "k": 16,
+    "start": 4,
+    "order": "City (alphabetical) then Date",
+    "all_means": [
+      60.7149,
+      58.9278,
+      59.4274,
+      58.7105,
+      57.8419,
+      57.2558,
+      60.2637,
+      60.757,
+      59.1599,
+      59.0644,
+      57.7228,
+      57.787,
+      57.6724,
+      58.547,
+      58.6295,
+      60.8497
+    ],
+    "all_props": [
+      0.3632,
+      0.3386,
+      0.3475,
+      0.3296,
+      0.3251,
+      0.3363,
+      0.3363,
+      0.3206,
+      0.3139,
+      0.3677,
+      0.3475,
+      0.352,
+      0.3318,
+      0.3296,
+      0.343,
+      0.3632
+    ],
+    "true": {
+      "V_sys": 1.306921,
+      "V_sys_identity": 1.306921,
+      "V_srs": 6.091923,
+      "RE_vs_SRS": 4.6613,
+      "RE_vs_prop": 3.8004,
+      "RE_vs_neyman": 3.4537,
+      "Vp_sys": 0.00023139,
+      "RE_p_vs_SRS": 2.0399,
+      "S2_wsy": 2902.9266,
+      "rho_wsy": -0.0018,
+      "V_sys_alt_order": 2.155425,
+      "RE_alt_order": 2.8263,
+      "V_sys_shuffled": 4.856569,
+      "RE_shuffled": 1.2544,
+      "range_means": [
+        57.2558,
+        60.8497
+      ]
+    },
+    "k_effect": [
+      {
+        "k": 8,
+        "n": 892,
+        "V_sys": 0.976596,
+        "V_srs": 2.842897,
+        "RE_vs_SRS": 2.911,
+        "min_mean": 57.7572,
+        "max_mean": 60.8034
+      },
+      {
+        "k": 16,
+        "n": 446,
+        "V_sys": 1.306921,
+        "V_srs": 6.091923,
+        "RE_vs_SRS": 4.6613,
+        "min_mean": 57.2558,
+        "max_mean": 60.8497
+      },
+      {
+        "k": 32,
+        "n": 223,
+        "V_sys": 2.616334,
+        "V_srs": 12.589974,
+        "RE_vs_SRS": 4.8121,
+        "min_mean": 55.4118,
+        "max_mean": 62.9049
+      }
+    ],
+    "anova": {
+      "SSB": 9326.19,
+      "SSW": 20668837.33,
+      "SST": 20678163.51,
+      "df_b": 15,
+      "df_w": 7120,
+      "MSB": 621.746,
+      "MSW": 2902.927,
+      "F": 0.2142,
+      "p": 0.999384,
+      "S2_wsy": 2902.9266,
+      "S2": 2898.1308
+    },
+    "est": {
+      "mean": 58.7105,
+      "var_mean": 1.957106,
+      "se_mean": 1.399,
+      "ci_mean": [
+        55.9686,
+        61.4525
+      ],
+      "total": 418958.4,
+      "var_total": 99660747.3,
+      "se_total": 9983.0,
+      "ci_total": [
+        399392.0,
+        438524.8
+      ],
+      "p": 0.3296,
+      "var_p": 0.00021729,
+      "se_p": 0.0147,
+      "ci_p": [
+        0.3007,
+        0.3585
+      ],
+      "fpc": 0.9375,
+      "abs_err_mean": 0.2477,
+      "abs_err_p": 0.0108,
+      "covers_mean": true,
+      "covers_p": true,
+      "var_mean_srs_formula": 5.083803,
+      "se_mean_srs_formula": 2.2547,
+      "var_p_srs_formula": 0.00046551
+    }
+  },
+  "unit4": {
+    "Ncl": 243,
+    "Mbar": 29.366,
+    "ncl": 15,
+    "fc": 0.0617,
+    "n_expected": 440.5,
+    "n_realised": 433,
+    "selected": [
+      {
+        "cluster": "Bengaluru | 03-Mar",
+        "M_i": 31,
+        "mean_i": 48.91
+      },
+      {
+        "cluster": "Bhopal | 11-Nov",
+        "M_i": 30,
+        "mean_i": 89.59
+      },
+      {
+        "cluster": "Chennai | 01-Jan",
+        "M_i": 31,
+        "mean_i": 62.09
+      },
+      {
+        "cluster": "Chennai | 07-Jul",
+        "M_i": 31,
+        "mean_i": 41.29
+      },
+      {
+        "cluster": "Delhi | 09-Sep",
+        "M_i": 30,
+        "mean_i": 40.13
+      },
+      {
+        "cluster": "Gurugram | 08-Aug",
+        "M_i": 31,
+        "mean_i": 34.28
+      },
+      {
+        "cluster": "Jaipur | 08-Aug",
+        "M_i": 31,
+        "mean_i": 26.46
+      },
+      {
+        "cluster": "Kolkata | 11-Nov",
+        "M_i": 30,
+        "mean_i": 87.23
+      },
+      {
+        "cluster": "Lucknow | 04-Apr",
+        "M_i": 30,
+        "mean_i": 103.1
+      },
+      {
+        "cluster": "Mumbai | 12-Dec",
+        "M_i": 31,
+        "mean_i": 81.87
+      },
+      {
+        "cluster": "Patna | 05-May",
+        "M_i": 31,
+        "mean_i": 56.44
+      },
+      {
+        "cluster": "Shillong | 08-Aug",
+        "M_i": 5,
+        "mean_i": 19.92
+      },
+      {
+        "cluster": "Thiruvananthapuram | 08-Aug",
+        "M_i": 31,
+        "mean_i": 12.2
+      },
+      {
+        "cluster": "Thiruvananthapuram | 12-Dec",
+        "M_i": 31,
+        "mean_i": 29.81
+      },
+      {
+        "cluster": "Visakhapatnam | 04-Apr",
+        "M_i": 29,
+        "mean_i": 27.31
+      }
+    ],
+    "M_min": 5,
+    "M_max": 31,
+    "true": {
+      "V_cl": 114.303788,
+      "V_srs_same_n": 6.173149,
+      "RE_vs_SRS": 0.054,
+      "deff": 18.5163,
+      "deff_formula": 18.0374,
+      "Vp_cl": 0.00845181,
+      "RE_p_vs_SRS": 0.0566,
+      "V_total_unbiased": 6127978972.5,
+      "SE_total_unbiased": 78281.4,
+      "SE_total_ratio": 76293.1,
+      "week_clusters": {
+        "Ncl": 1040,
+        "Mbar": 6.86,
+        "ncl": 65,
+        "V": 32.609166,
+        "RE_vs_SRS": 0.1868
+      }
+    },
+    "anova": {
+      "SSB": 12680500.27,
+      "SSW": 7997663.24,
+      "SST": 20678163.51,
+      "df_b": 242,
+      "df_w": 6893,
+      "MSB": 52398.761,
+      "MSW": 1160.259,
+      "F": 45.1613,
+      "p": 0.0,
+      "m0": 29.364,
+      "icc": 0.6006,
+      "sample": {
+        "F": 63.6072,
+        "p": 3.3872514442817615e-94,
+        "MSB": 22468.576,
+        "MSW": 353.24,
+        "icc": 0.6852,
+        "df_b": 14,
+        "df_w": 418
+      }
+    },
+    "est": {
+      "mean": 52.3949,
+      "var_mean": 48.795698,
+      "se_mean": 6.9854,
+      "ci_mean": [
+        38.7038,
+        66.086
+      ],
+      "total": 373890.0,
+      "var_total": 2484798716.3,
+      "se_total": 49847.8,
+      "ci_total": [
+        276190.2,
+        471589.8
+      ],
+      "p": 0.3372,
+      "var_p": 0.00940629,
+      "se_p": 0.097,
+      "ci_p": [
+        0.1471,
+        0.5273
+      ],
+      "fpc": 0.9383,
+      "abs_err_mean": 6.5633,
+      "abs_err_p": 0.0032,
+      "covers_mean": true,
+      "covers_p": true,
+      "total_unbiased": 367529.2,
+      "se_total_unbiased": 54736.1
+    }
+  },
+  "anova_strata": {
+    "population": {
+      "SSB": 3822432.4,
+      "SSW": 16855731.11,
+      "SST": 20678163.51,
+      "df_b": 3,
+      "df_w": 7132,
+      "MSB": 1274144.133,
+      "MSW": 2363.395,
+      "F": 539.1161,
+      "p": 8.47616176e-316,
+      "eta2": 0.1849
+    },
+    "sample": {
+      "SSB": 291164.32,
+      "SSW": 922306.68,
+      "df_b": 3,
+      "df_w": 442,
+      "MSB": 97054.774,
+      "MSW": 2086.667,
+      "F": 46.5119,
+      "p": 3.8500186409122184e-26,
+      "eta2": 0.2399
+    },
+    "checks": {
+      "levene_W": 22.0094,
+      "levene_p": 2.6658534106980604e-13,
+      "kruskal_H": 141.6174,
+      "kruskal_p": 1.6931598021351637e-30,
+      "F_log": 64.0009,
+      "p_log": 2.2100661778983463e-34,
+      "shapiro_W": 0.7679,
+      "shapiro_p": 1.273377588179138e-24,
+      "skew_sample": 2.6342,
+      "skew_log_sample": 0.034
+    }
+  },
+  "ftests": [
+    {
+      "larger": "SRSWOR",
+      "smaller": "Stratified (proportional)",
+      "v_larger": 5.221553,
+      "v_smaller": 4.385057,
+      "df1": 445,
+      "df2": 442,
+      "F": 1.1908,
+      "F_crit_two_sided": 1.2049,
+      "p": 0.066371,
+      "reject": false
+    },
+    {
+      "larger": "SRSWOR",
+      "smaller": "Stratified (Neyman)",
+      "v_larger": 5.221553,
+      "v_smaller": 4.468614,
+      "df1": 445,
+      "df2": 442,
+      "F": 1.1685,
+      "F_crit_two_sided": 1.2049,
+      "p": 0.101496,
+      "reject": false
+    },
+    {
+      "larger": "Stratified (Neyman)",
+      "smaller": "Stratified (proportional)",
+      "v_larger": 4.468614,
+      "v_smaller": 4.385057,
+      "df1": 442,
+      "df2": 442,
+      "F": 1.0191,
+      "F_crit_two_sided": 1.2053,
+      "p": 0.842806,
+      "reject": false
+    },
+    {
+      "larger": "SRSWOR",
+      "smaller": "Systematic",
+      "v_larger": 5.221553,
+      "v_smaller": 1.957106,
+      "df1": 445,
+      "df2": 445,
+      "F": 2.668,
+      "F_crit_two_sided": 1.2045,
+      "p": 0.0,
+      "reject": true
+    },
+    {
+      "larger": "Cluster",
+      "smaller": "SRSWOR",
+      "v_larger": 48.795698,
+      "v_smaller": 5.221553,
+      "df1": 14,
+      "df2": 445,
+      "F": 9.3451,
+      "F_crit_two_sided": 1.8954,
+      "p": 0.0,
+      "reject": true
+    }
+  ],
+  "simulation": [
+    {
+      "design": "SRSWOR",
+      "mean_of_estimates": 59.0389,
+      "bias": 0.0807,
+      "empirical_SE": 2.4976,
+      "MSE": 6.2318,
+      "coverage_95": 0.952,
+      "p_mean": 0.3397,
+      "p_empirical_SE": 0.0217,
+      "p_coverage_95": 0.946
+    },
+    {
+      "design": "SRSWR",
+      "mean_of_estimates": 59.1439,
+      "bias": 0.1857,
+      "empirical_SE": 2.4262,
+      "MSE": 5.9092,
+      "coverage_95": 0.954,
+      "p_mean": 0.3412,
+      "p_empirical_SE": 0.0221,
+      "p_coverage_95": 0.946
+    },
+    {
+      "design": "Stratified (prop.)",
+      "mean_of_estimates": 59.1011,
+      "bias": 0.1429,
+      "empirical_SE": 2.2613,
+      "MSE": 5.1238,
+      "coverage_95": 0.94,
+      "p_mean": 0.3414,
+      "p_empirical_SE": 0.0175,
+      "p_coverage_95": 0.97
+    },
+    {
+      "design": "Stratified (Neyman)",
+      "mean_of_estimates": 59.0038,
+      "bias": 0.0456,
+      "empirical_SE": 2.0491,
+      "MSE": 4.1924,
+      "coverage_95": 0.962,
+      "p_mean": 0.3399,
+      "p_empirical_SE": 0.018,
+      "p_coverage_95": 0.956
+    },
+    {
+      "design": "Systematic",
+      "mean_of_estimates": 58.9891,
+      "bias": 0.0309,
+      "empirical_SE": 1.1495,
+      "MSE": 1.3195,
+      "coverage_95": 1.0,
+      "p_mean": 0.3402,
+      "p_empirical_SE": 0.0155,
+      "p_coverage_95": 1.0
+    },
+    {
+      "design": "Cluster",
+      "mean_of_estimates": 59.2567,
+      "bias": 0.2984,
+      "empirical_SE": 10.6273,
+      "MSE": 112.8037,
+      "coverage_95": 0.896,
+      "p_mean": 0.3428,
+      "p_empirical_SE": 0.0896,
+      "p_coverage_95": 0.936
+    }
+  ],
+  "comparison": [
+    {
+      "design": "SRSWOR",
+      "mean": 59.0666,
+      "se_mean": 2.2851,
+      "ci_low": 54.5879,
+      "ci_high": 63.5453,
+      "abs_err_mean": 0.1084,
+      "true_se": 2.4682,
+      "RE_vs_SRSWOR": 1.0,
+      "total": 421499.2,
+      "se_total": 16306.3,
+      "p": 0.343,
+      "se_p": 0.0218,
+      "ci_p_low": 0.3003,
+      "ci_p_high": 0.3858,
+      "abs_err_p": 0.0027,
+      "RE_p_vs_SRSWOR": 1.0
+    },
+    {
+      "design": "SRSWR",
+      "mean": 56.1234,
+      "se_mean": 2.5646,
+      "ci_low": 51.0969,
+      "ci_high": 61.15,
+      "abs_err_mean": 2.8348,
+      "true_se": 2.5489,
+      "RE_vs_SRSWOR": 0.938,
+      "total": 400496.6,
+      "se_total": 18301.1,
+      "p": 0.3027,
+      "se_p": 0.0218,
+      "ci_p_low": 0.26,
+      "ci_p_high": 0.3454,
+      "abs_err_p": 0.0377,
+      "RE_p_vs_SRSWOR": 0.938
+    },
+    {
+      "design": "Stratified (prop.)",
+      "mean": 61.5451,
+      "se_mean": 2.0941,
+      "ci_low": 57.4408,
+      "ci_high": 65.6494,
+      "abs_err_mean": 2.5868,
+      "true_se": 2.2286,
+      "RE_vs_SRSWOR": 1.227,
+      "total": 439185.8,
+      "se_total": 14943.2,
+      "p": 0.3564,
+      "se_p": 0.0194,
+      "ci_p_low": 0.3183,
+      "ci_p_high": 0.3944,
+      "abs_err_p": 0.016,
+      "RE_p_vs_SRSWOR": 1.265
+    },
+    {
+      "design": "Stratified (Neyman)",
+      "mean": 61.8936,
+      "se_mean": 2.1139,
+      "ci_low": 57.7504,
+      "ci_high": 66.0368,
+      "abs_err_mean": 2.9354,
+      "true_se": 2.1245,
+      "RE_vs_SRSWOR": 1.35,
+      "total": 441672.8,
+      "se_total": 15084.9,
+      "p": 0.3406,
+      "se_p": 0.0185,
+      "ci_p_low": 0.3043,
+      "ci_p_high": 0.3769,
+      "abs_err_p": 0.0002,
+      "RE_p_vs_SRSWOR": 1.313
+    },
+    {
+      "design": "Systematic",
+      "mean": 58.7105,
+      "se_mean": 1.399,
+      "ci_low": 55.9686,
+      "ci_high": 61.4525,
+      "abs_err_mean": 0.2477,
+      "true_se": 1.1432,
+      "RE_vs_SRSWOR": 4.661,
+      "total": 418958.4,
+      "se_total": 9983.0,
+      "p": 0.3296,
+      "se_p": 0.0147,
+      "ci_p_low": 0.3007,
+      "ci_p_high": 0.3585,
+      "abs_err_p": 0.0108,
+      "RE_p_vs_SRSWOR": 2.04
+    },
+    {
+      "design": "Cluster",
+      "mean": 52.3949,
+      "se_mean": 6.9854,
+      "ci_low": 38.7038,
+      "ci_high": 66.086,
+      "abs_err_mean": 6.5633,
+      "true_se": 10.6913,
+      "RE_vs_SRSWOR": 0.054,
+      "total": 373890.0,
+      "se_total": 49847.8,
+      "p": 0.3372,
+      "se_p": 0.097,
+      "ci_p_low": 0.1471,
+      "ci_p_high": 0.5273,
+      "abs_err_p": 0.0032,
+      "RE_p_vs_SRSWOR": 0.057
+    }
+  ],
+  "settings": {
+    "year": 2019,
+    "limit": 60.0,
+    "seed": 2026,
+    "R": 500,
+    "z": 1.96
+  }
+}
